@@ -89,3 +89,20 @@ To make student academic performance easier to understand through interactive da
 Srividya Pendli
 
 B.Tech – Computer Science and Engineering (Data Science)
+
+## 📸 Dashboard Screenshots
+
+### Dashboard Overview
+![Dashboard Overview](screenshots/dashboard.png)
+
+### Student Performance Analysis
+![Student Performance](screenshots/dashboard1.png)
+
+### Student Records
+![Student Records](screenshots/dashboard2.png)
+
+### Subject Analysis
+![Subject Analysis](screenshots/dashboard3.png)
+
+### Performance Analysis
+![Performance Analysis](screenshots/dashboard4.png)
